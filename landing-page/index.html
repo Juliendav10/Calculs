@@ -93,6 +93,50 @@ section.block{padding:72px 0 0}
 footer{margin-top:72px;border-top:1px solid var(--border);padding:28px 0;color:var(--text-3);font-size:13px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
+
+/* Réalisations */
+.note{margin:-12px 0 24px;font-size:14px;color:var(--text-3)}
+.filters{display:flex;gap:8px}
+.chip{font:600 13px var(--font);padding:8px 16px;border-radius:99px;border:1px solid var(--border-strong);background:#fff;color:var(--text-2);cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--red-500);color:var(--red-500)}
+.chip.on{background:var(--red-500);border-color:var(--red-500);color:#fff}
+.grid-tpl{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tpl{padding:10px;display:flex;flex-direction:column}
+.tpl.hide{display:none}
+.shot{aspect-ratio:4/3;border-radius:10px;border:1px solid var(--border);overflow:hidden;background:var(--bg);position:relative;transition:transform .25s}
+.tpl:hover .shot{transform:scale(1.02)}
+.bar{display:flex;align-items:center;gap:4px;padding:5px 8px;background:#fff;border-bottom:1px solid var(--border)}
+.bar i{width:5px;height:5px;border-radius:50%;background:#d3dbe8}
+.bar em{margin-left:8px;font:normal 7px var(--font);color:var(--text-3);background:#f1f5fa;border-radius:99px;padding:2px 10px}
+.mini{padding:8px 10px;display:flex;flex-direction:column;gap:7px;height:calc(100% - 22px)}
+.m-nav{display:flex;align-items:center;gap:6px}
+.m-nav strong{font:800 8px var(--font);color:var(--c1);margin-right:auto}
+.m-nav span{width:14px;height:3px;border-radius:2px;background:var(--c1);opacity:.35}
+.m-head{font:800 12px/1.15 var(--font);color:#111827;max-width:70%;letter-spacing:-.02em}
+.m-hero{display:flex;gap:8px;align-items:center}
+.m-hero.c{flex-direction:column;align-items:flex-start}
+.m-text{flex:1;display:flex;flex-direction:column;gap:4px}
+.m-t1,.m-t2,.m-t3{display:block;height:3px;border-radius:2px;background:#94a3b8;opacity:.6}
+.m-t1{width:90%}.m-t2{width:70%}.m-t3{width:55%}
+.m-btn{display:block;width:34px;height:10px;border-radius:3px;background:var(--c1);margin-top:2px}
+.m-img{flex:1;min-height:48px;align-self:stretch;border-radius:6px;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.m-split{display:flex;gap:8px;align-items:stretch}
+.m-row,.m-cards,.m-grid{display:grid;gap:5px;margin-top:auto}
+.m-row,.m-cards{grid-template-columns:repeat(3,1fr)}
+.m-grid{grid-template-columns:repeat(4,1fr)}
+.m-row span,.m-cards span,.m-grid span{height:22px;border-radius:5px;background:#fff;border:1px solid var(--c2);box-shadow:inset 0 -3px 0 var(--c2)}
+.m-grid span{height:16px}
+.tpl-body{padding:12px 6px 6px;display:flex;flex-direction:column;gap:2px;flex:1}
+.tpl-body h3{font-size:16px}
+.tpl-body p{font-size:13px;color:var(--text-3)}
+.tpl-body .feat{color:var(--text-2);margin-top:4px}
+.tpl-foot{padding:12px 6px 2px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);margin-top:10px}
+.tag{font:700 11px var(--font);letter-spacing:.04em;text-transform:uppercase;color:var(--red-500);background:rgba(37,99,235,.1);padding:4px 10px;border-radius:99px}
+.tpl-foot a{font-weight:700;font-size:13px;color:var(--text)}
+.tpl-foot a:hover{color:var(--red-500)}
+@media(max-width:1000px){.grid-tpl{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.grid-tpl{grid-template-columns:1fr}}
+
 @media(max-width:1000px){
   .hero-grid{grid-template-columns:1fr 1fr}
   .stats{grid-column:1/-1;grid-template-columns:repeat(3,1fr)}
@@ -128,6 +172,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </a>
   <nav><ul>
     <li><a href="#services">Services</a></li>
+    <li><a href="#realisations">Réalisations</a></li>
     <li><a href="#methode">Méthode</a></li>
     <li><a href="#avis">Avis clients</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -186,6 +231,137 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </div></section>
 
+
+<section class="block" id="realisations"><div class="wrap">
+  <div class="head"><div><div class="eyebrow">Réalisations</div><h2>Templates prêts à personnaliser</h2></div>
+    <div class="filters" role="group" aria-label="Filtrer par plateforme">
+      <button class="chip on" data-f="all">Tous</button><button class="chip" data-f="Webflow">Webflow</button><button class="chip" data-f="WordPress">WordPress</button>
+    </div></div>
+  <p class="note">Concepts de sites par secteur d'activité, chacun adaptable à votre marque. Remplace-les par tes vraies réalisations au fur et à mesure.</p>
+  <div class="grid-tpl">
+    <article class="card tpl" data-platform="WordPress">
+      <div class="shot" style="--c1:#b45309;--c2:#fbbf24;--bg:#fff7ed">
+        <div class="bar"><i></i><i></i><i></i><em>lecomptoir.fr</em></div>
+        <div class="mini">
+          <div class="m-nav"><strong>Le Comptoir</strong><span></span><span></span><span></span></div>
+          <p class="m-head">Cuisine de saison, faite maison</p>
+          <div class="m-hero"><div class="m-text"><i class="m-t1"></i><i class="m-t2"></i><i class="m-t3"></i><b class="m-btn"></b></div><div class="m-img"></div></div><div class="m-row"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="tpl-body"><h3>Le Comptoir</h3><p>Restaurant & bistrot</p><p class="feat">Réservation en ligne, carte, galerie</p></div>
+      <div class="tpl-foot"><span class="tag">WordPress</span><a href="#contact">Obtenir ce template →</a></div>
+    </article>
+    <article class="card tpl" data-platform="Webflow">
+      <div class="shot" style="--c1:#059669;--c2:#34d399;--bg:#ecfdf5">
+        <div class="bar"><i></i><i></i><i></i><em>vitaliscoaching.fr</em></div>
+        <div class="mini">
+          <div class="m-nav"><strong>Vitalis Coaching</strong><span></span><span></span><span></span></div>
+          <p class="m-head">Transformez votre corps en 12 semaines</p>
+          <div class="m-hero c"><i class="m-t1"></i><i class="m-t2"></i><b class="m-btn"></b></div><div class="m-cards"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="tpl-body"><h3>Vitalis Coaching</h3><p>Coach sportif</p><p class="feat">Programmes, tarifs, prise de RDV</p></div>
+      <div class="tpl-foot"><span class="tag">Webflow</span><a href="#contact">Obtenir ce template →</a></div>
+    </article>
+    <article class="card tpl" data-platform="WordPress">
+      <div class="shot" style="--c1:#1e3a8a;--c2:#93c5fd;--bg:#eff6ff">
+        <div class="bar"><i></i><i></i><i></i><em>maîtrelaurent.fr</em></div>
+        <div class="mini">
+          <div class="m-nav"><strong>Maître Laurent</strong><span></span><span></span><span></span></div>
+          <p class="m-head">Votre défense, notre engagement</p>
+          <div class="m-split"><div class="m-img"></div><div class="m-text"><i class="m-t1"></i><i class="m-t2"></i><b class="m-btn"></b></div></div><div class="m-grid"><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="tpl-body"><h3>Maître Laurent</h3><p>Cabinet d'avocat</p><p class="feat">Domaines d'expertise, contact</p></div>
+      <div class="tpl-foot"><span class="tag">WordPress</span><a href="#contact">Obtenir ce template →</a></div>
+    </article>
+    <article class="card tpl" data-platform="Webflow">
+      <div class="shot" style="--c1:#111827;--c2:#9ca3af;--bg:#f3f4f6">
+        <div class="bar"><i></i><i></i><i></i><em>lumenstudio.fr</em></div>
+        <div class="mini">
+          <div class="m-nav"><strong>Lumen Studio</strong><span></span><span></span><span></span></div>
+          <p class="m-head">Des images qui racontent votre histoire</p>
+          <div class="m-hero"><div class="m-text"><i class="m-t1"></i><i class="m-t2"></i><i class="m-t3"></i><b class="m-btn"></b></div><div class="m-img"></div></div><div class="m-row"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="tpl-body"><h3>Lumen Studio</h3><p>Photographe</p><p class="feat">Portfolio plein écran, galeries</p></div>
+      <div class="tpl-foot"><span class="tag">Webflow</span><a href="#contact">Obtenir ce template →</a></div>
+    </article>
+    <article class="card tpl" data-platform="WordPress">
+      <div class="shot" style="--c1:#0f766e;--c2:#5eead4;--bg:#f0fdfa">
+        <div class="bar"><i></i><i></i><i></i><em>maisonhorizon.fr</em></div>
+        <div class="mini">
+          <div class="m-nav"><strong>Maison Horizon</strong><span></span><span></span><span></span></div>
+          <p class="m-head">Trouvez le bien qui vous ressemble</p>
+          <div class="m-hero c"><i class="m-t1"></i><i class="m-t2"></i><b class="m-btn"></b></div><div class="m-cards"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="tpl-body"><h3>Maison Horizon</h3><p>Agence immobilière</p><p class="feat">Annonces, filtres, estimation</p></div>
+      <div class="tpl-foot"><span class="tag">WordPress</span><a href="#contact">Obtenir ce template →</a></div>
+    </article>
+    <article class="card tpl" data-platform="Webflow">
+      <div class="shot" style="--c1:#be185d;--c2:#f9a8d4;--bg:#fdf2f8">
+        <div class="bar"><i></i><i></i><i></i><em>nordique.fr</em></div>
+        <div class="mini">
+          <div class="m-nav"><strong>Nordique</strong><span></span><span></span><span></span></div>
+          <p class="m-head">Nouvelle collection printemps</p>
+          <div class="m-split"><div class="m-img"></div><div class="m-text"><i class="m-t1"></i><i class="m-t2"></i><b class="m-btn"></b></div></div><div class="m-grid"><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="tpl-body"><h3>Nordique</h3><p>Boutique en ligne</p><p class="feat">Catalogue, panier, paiement</p></div>
+      <div class="tpl-foot"><span class="tag">Webflow</span><a href="#contact">Obtenir ce template →</a></div>
+    </article>
+    <article class="card tpl" data-platform="WordPress">
+      <div class="shot" style="--c1:#c2410c;--c2:#fdba74;--bg:#fff7ed">
+        <div class="bar"><i></i><i></i><i></i><em>bâtiplus.fr</em></div>
+        <div class="mini">
+          <div class="m-nav"><strong>Bâti Plus</strong><span></span><span></span><span></span></div>
+          <p class="m-head">Rénovation clé en main</p>
+          <div class="m-hero"><div class="m-text"><i class="m-t1"></i><i class="m-t2"></i><i class="m-t3"></i><b class="m-btn"></b></div><div class="m-img"></div></div><div class="m-row"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="tpl-body"><h3>Bâti Plus</h3><p>Artisan & BTP</p><p class="feat">Réalisations, devis en ligne</p></div>
+      <div class="tpl-foot"><span class="tag">WordPress</span><a href="#contact">Obtenir ce template →</a></div>
+    </article>
+    <article class="card tpl" data-platform="Webflow">
+      <div class="shot" style="--c1:#0369a1;--c2:#7dd3fc;--bg:#f0f9ff">
+        <div class="bar"><i></i><i></i><i></i><em>cliniqueaura.fr</em></div>
+        <div class="mini">
+          <div class="m-nav"><strong>Clinique Aura</strong><span></span><span></span><span></span></div>
+          <p class="m-head">Prenez soin de vous, simplement</p>
+          <div class="m-hero c"><i class="m-t1"></i><i class="m-t2"></i><b class="m-btn"></b></div><div class="m-cards"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="tpl-body"><h3>Clinique Aura</h3><p>Santé & bien-être</p><p class="feat">Praticiens, RDV, infos pratiques</p></div>
+      <div class="tpl-foot"><span class="tag">Webflow</span><a href="#contact">Obtenir ce template →</a></div>
+    </article>
+    <article class="card tpl" data-platform="Webflow">
+      <div class="shot" style="--c1:#6d28d9;--c2:#c4b5fd;--bg:#f5f3ff">
+        <div class="bar"><i></i><i></i><i></i><em>flowly.fr</em></div>
+        <div class="mini">
+          <div class="m-nav"><strong>Flowly</strong><span></span><span></span><span></span></div>
+          <p class="m-head">Automatisez vos tâches en 1 clic</p>
+          <div class="m-split"><div class="m-img"></div><div class="m-text"><i class="m-t1"></i><i class="m-t2"></i><b class="m-btn"></b></div></div><div class="m-grid"><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="tpl-body"><h3>Flowly</h3><p>SaaS & startup</p><p class="feat">Fonctionnalités, tarifs, essai gratuit</p></div>
+      <div class="tpl-foot"><span class="tag">Webflow</span><a href="#contact">Obtenir ce template →</a></div>
+    </article>
+    <article class="card tpl" data-platform="WordPress">
+      <div class="shot" style="--c1:#15803d;--c2:#86efac;--bg:#f0fdf4">
+        <div class="bar"><i></i><i></i><i></i><em>horizonsolidaire.fr</em></div>
+        <div class="mini">
+          <div class="m-nav"><strong>Horizon Solidaire</strong><span></span><span></span><span></span></div>
+          <p class="m-head">Agissons ensemble pour demain</p>
+          <div class="m-hero"><div class="m-text"><i class="m-t1"></i><i class="m-t2"></i><i class="m-t3"></i><b class="m-btn"></b></div><div class="m-img"></div></div><div class="m-row"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <div class="tpl-body"><h3>Horizon Solidaire</h3><p>Association</p><p class="feat">Dons, actions, événements</p></div>
+      <div class="tpl-foot"><span class="tag">WordPress</span><a href="#contact">Obtenir ce template →</a></div>
+    </article>
+  </div>
+</div></section>
+
 <section class="block" id="methode"><div class="wrap">
   <div class="head"><div><div class="eyebrow">Méthode</div><h2>Un projet clair, en 3 étapes</h2></div></div>
   <div class="grid-3">
@@ -213,5 +389,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </main>
 
 <footer><div class="wrap"><span>© 2026 Davilus Julien — Freelance Webflow &amp; WordPress</span><span>Mentions légales · Politique de confidentialité</span></div></footer>
+
+<script>
+document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+  document.querySelectorAll('.tpl').forEach(function(c){c.classList.toggle('hide',b.dataset.f!=='all'&&c.dataset.platform!==b.dataset.f)});
+});});
+</script>
 </body>
 </html>
